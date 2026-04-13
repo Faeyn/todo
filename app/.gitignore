@@ -1,0 +1,26 @@
+# Flutter / Dart build outputs
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+
+# Android build artifacts
+android/.gradle/
+android/local.properties
+android/key.properties
+android/app/debug.keystore
+
+# iOS / macOS CocoaPods
+ios/.symlinks/
+ios/Pods/
+macos/.symlinks/
+macos/Pods/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Coverage
+coverage/

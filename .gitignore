@@ -1,0 +1,10 @@
+# Go build artifacts
+server/todo-server
+
+# SQLite database files (runtime data, not source)
+server/*.db
+server/*.db-shm
+server/*.db-wal
+
+# Secrets
+server/.env
